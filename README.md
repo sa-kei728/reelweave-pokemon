@@ -12,7 +12,16 @@ The part for Pokémon. It gives the shared features the knowledge that belongs t
 ## Data passed on
 
 - **Takes:** the list of footage, and signals
-- **Gives:** breaks between scenes, weights of events, readings of names, areas to keep visible, and rules for cuts
+- **Gives:** signals, terms and readings, areas to keep visible, and instructions for cuts
+
+| Gives | What is in it |
+|---|---|
+| Signals | Breaks between scenes or turns, added as kinds of signals. The weight of an event is written into the "weight" of its signal |
+| Terms and readings | How the name of a Pokémon, a move, or an item is written and read, its kind, and a short explanation |
+| Areas to keep visible | The place on the screen, the section, and the reason |
+| Instructions for cuts | Ranges that must not be cut, ranges that may be skipped, and the reason |
+
+The names and the contents follow [the form of the data in reelweave-core](https://github.com/sa-kei728/reelweave-core/blob/main/docs/data.md) (in Japanese).
 
 ## Required (rough draft)
 
